@@ -1,0 +1,65 @@
+The first law of thermodynamics states that, in a process without transfer of matter, the change in the internal energy of a thermodynamic system is equal to the energy gained as heat minus the thermodynamic work done by the system on its surroundings.
+
+The change in internal energy of a closed system is therefore determined by the balance between heat transfer and work transfer. An equivalent statement is that perpetual motion machines of the first kind are impossible. Work done by a system on its surroundings requires that the system's internal energy decrease or be consumed. The amount of internal energy lost by that work must be resupplied as heat by an external energy source or as work by an external machine acting on the system in order for the system to continue operating.
+
+For processes that include transfer of matter, a further statement is needed. When two systems, which may have different chemical compositions and are initially separated but otherwise isolated, are combined into a new system, the internal energy of the combined system equals the sum of the internal energies of the two original systems.
+
+The first law is an expression of the principle of conservation of energy, which states that energy can be transformed from one form to another but cannot be created or destroyed.
+
+Internal energy is a principal property of the thermodynamic state, whereas heat and work are modes of energy transfer by which a process may change that state. A change of internal energy may be achieved by any combination of heat added or removed and work performed on or by the system. As a state function, internal energy does not depend on the manner or the path by which the system arrived at its present state.
+
+The second law of thermodynamics states that heat does not spontaneously flow from a colder body to a hotter body.
+
+The second law refers to a system of matter and radiation that initially contains inhomogeneities in temperature, pressure, chemical potential, and other intensive properties. When the system is isolated from the outside world, there exists a thermodynamic quantity called entropy that increases as the constraints are removed. Entropy eventually reaches a maximum value at thermodynamic equilibrium when the inhomogeneities practically vanish.
+
+The many versions of the second law all express the general irreversibility of transitions involved in systems approaching thermodynamic equilibrium. In macroscopic thermodynamics, the second law is a basic observation applicable to any actual thermodynamic process. In statistical thermodynamics, the second law is viewed as a consequence of molecular chaos.
+
+The third law of thermodynamics states that as the temperature of a system approaches absolute zero, all processes cease and the entropy of the system approaches a minimum value.
+
+This law is a statistical law of nature regarding entropy and the impossibility of reaching absolute zero temperature. It provides an absolute reference point for the determination of entropy. An equivalent statement is that it is impossible to reach absolute zero by any finite number of processes.
+
+An important concept in thermodynamics is the thermodynamic system, which is a precisely defined region of the universe under study. Everything outside the system is called the surroundings. A system is separated from the remainder of the universe by a boundary that may be physical or conceptual but serves to confine the system to a finite region.
+
+Transfers of energy as work, as heat, or of matter between the system and the surroundings take place through these boundaries according to their permeabilities. Matter or energy that pass across the boundary and change the internal energy of the system must be accounted for in the energy balance equation.
+
+The volume contained by the boundaries can represent many physical situations. It may describe a body of steam in an engine, a quantity of gas in a container, a single atom, or even larger systems such as a tropical cyclone or the event horizon of a black hole.
+
+Boundaries are commonly classified as fixed, movable, real, or imaginary. In an engine, a fixed boundary means that the piston is locked in position and a constant-volume process may occur. If the piston is allowed to move, then that boundary becomes movable. For closed systems, boundaries are usually real, whereas for open systems boundaries are often treated as imaginary.
+
+Thermodynamics distinguishes several classes of systems according to what is allowed to cross their boundaries.
+
+An open system permits the transfer of mass, work, and heat.
+
+A closed system permits the transfer of work and heat but not mass.
+
+A thermally isolated system permits work transfer but no heat or mass transfer.
+
+A mechanically isolated system permits heat transfer but no work or mass transfer.
+
+An isolated system permits neither mass transfer, nor heat transfer, nor work transfer.
+
+As time passes in an isolated system, internal differences of pressure, density, and temperature tend to disappear. A system in which all equalizing processes have been completed is said to be in a state of thermodynamic equilibrium.
+
+Once in thermodynamic equilibrium, a system's properties are unchanging in time. Systems in equilibrium are generally much simpler and easier to understand than systems that are not in equilibrium. For this reason, thermodynamic analyses often assume that each intermediate state in a process is itself an equilibrium state. Processes that proceed slowly enough to maintain equilibrium throughout are called reversible processes.
+
+When a system is at equilibrium under a given set of conditions, it is said to be in a definite thermodynamic state.
+
+The state of the system can be described by state quantities that do not depend on the process by which the system arrived there. These quantities are called state variables and are classified as intensive or extensive depending on how they change with the size of the system.
+
+The properties of a system are often described by an equation of state that specifies the relationships among these variables. A state may therefore be viewed as the instantaneous quantitative description of a system with a particular set of variables held fixed.
+
+A thermodynamic process is the energetic evolution of a thermodynamic system from an initial state to a final state. It can be described by process quantities and is usually distinguished according to which variables remain constant during the process.
+
+An adiabatic process occurs without the transfer of heat.
+
+An isenthalpic process occurs at constant enthalpy.
+
+An isentropic process is a reversible adiabatic process and occurs at constant entropy.
+
+An isobaric process occurs at constant pressure.
+
+An isochoric process occurs at constant volume.
+
+An isothermal process occurs at constant temperature.
+
+A steady-state process occurs without a change in internal energy.

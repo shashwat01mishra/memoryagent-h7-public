@@ -1,0 +1,49 @@
+doc,query_id,type,query,method,generator,qc,cr,qr,composite
+cet,1,definition,What is the Gibbs energy as defined in the text?,sentence,groq_llama70b,0.8255,0.9272,0.7504,0.8344
+cet,1,definition,What is the Gibbs energy as defined in the text?,recursive,groq_llama70b,0.7574,0.8938,0.7266,0.7926
+cet,1,definition,What is the Gibbs energy as defined in the text?,semantic,groq_llama70b,0.7543,0.9187,0.7191,0.7973
+cet,0,definition,What is a residual property as defined in the text?,sentence,groq_llama70b,0.7645,0.8727,0.7849,0.8074
+cet,0,definition,What is a residual property as defined in the text?,recursive,groq_llama70b,0.7527,0.8338,0.702,0.7628
+cet,0,definition,What is a residual property as defined in the text?,semantic,groq_llama70b,0.7537,0.9066,0.7809,0.8137
+canonical,4,definition,What is mean heat capacity?,sentence,groq_llama70b,0.699,0.8583,0.7471,0.7681
+canonical,4,definition,What is mean heat capacity?,recursive,groq_llama70b,0.6893,0.8701,0.7558,0.7718
+canonical,4,definition,What is mean heat capacity?,semantic,groq_llama70b,0.6432,0.8286,0.7352,0.7357
+wiki,3,definition,What is a thermodynamic system?,sentence,groq_llama70b,0.8344,0.8899,0.7452,0.8232
+wiki,3,definition,What is a thermodynamic system?,recursive,groq_llama70b,0.8019,0.8111,0.7511,0.788
+wiki,3,definition,What is a thermodynamic system?,semantic,groq_llama70b,0.8242,0.8877,0.7486,0.8202
+wiki,22,procedure,What is the full sequence of changes that occur when an isolated system with internal constraints moves from non-equilibrium to thermodynamic equilibrium?,sentence,groq_llama70b,0.7875,0.8985,0.8451,0.8437
+wiki,22,procedure,What is the full sequence of changes that occur when an isolated system with internal constraints moves from non-equilibrium to thermodynamic equilibrium?,recursive,groq_llama70b,0.7815,0.8544,0.834,0.8233
+wiki,22,procedure,What is the full sequence of changes that occur when an isolated system with internal constraints moves from non-equilibrium to thermodynamic equilibrium?,semantic,groq_llama70b,0.6926,0.7791,0.7984,0.7567
+cet,14,procedure,How does the Gibbs energy generate all other thermodynamic properties through mathematical operations?,sentence,groq_llama70b,0.7891,0.9034,0.836,0.8428
+cet,14,procedure,How does the Gibbs energy generate all other thermodynamic properties through mathematical operations?,recursive,groq_llama70b,0.7704,0.8874,0.8196,0.8258
+cet,14,procedure,How does the Gibbs energy generate all other thermodynamic properties through mathematical operations?,semantic,groq_llama70b,0.7701,0.9109,0.8123,0.8311
+wiki,9,procedure,What distinguishes a reversible process from an irreversible one in terms of intermediate states?,sentence,groq_llama70b,0.694,0.8104,0.827,0.7771
+wiki,9,procedure,What distinguishes a reversible process from an irreversible one in terms of intermediate states?,recursive,groq_llama70b,0.6769,0.7017,0.8334,0.7373
+wiki,9,procedure,What distinguishes a reversible process from an irreversible one in terms of intermediate states?,semantic,groq_llama70b,0.6719,0.7807,0.8036,0.7521
+wiki,7,procedure,How is an isentropic process defined and what conditions must it satisfy?,sentence,groq_llama70b,0.7381,0.8339,0.7785,0.7835
+wiki,7,procedure,How is an isentropic process defined and what conditions must it satisfy?,recursive,groq_llama70b,0.7053,0.7833,0.7737,0.7541
+wiki,7,procedure,How is an isentropic process defined and what conditions must it satisfy?,semantic,groq_llama70b,0.7184,0.6392,0.8024,0.72
+wiki,12,concept,Why is it impossible to reach absolute zero by any finite number of processes?,sentence,groq_llama70b,0.7684,0.9448,0.7677,0.827
+wiki,12,concept,Why is it impossible to reach absolute zero by any finite number of processes?,recursive,groq_llama70b,0.6686,0.8105,0.8552,0.7781
+wiki,12,concept,Why is it impossible to reach absolute zero by any finite number of processes?,semantic,groq_llama70b,0.7686,0.8566,0.7664,0.7972
+canonical,10,concept,"Why do ideal-gas internal energy, enthalpy, and heat capacities depend only on temperature?",sentence,groq_llama70b,0.8104,0.8533,0.8098,0.8245
+canonical,10,concept,"Why do ideal-gas internal energy, enthalpy, and heat capacities depend only on temperature?",recursive,groq_llama70b,0.7493,0.8179,0.7935,0.7869
+canonical,10,concept,"Why do ideal-gas internal energy, enthalpy, and heat capacities depend only on temperature?",semantic,groq_llama70b,0.8281,0.8025,0.8114,0.814
+cet,23,concept,Why does pressure have little effect on the properties of liquids far from the critical point?,sentence,groq_llama70b,0.7114,0.8563,0.8563,0.808
+cet,23,concept,Why does pressure have little effect on the properties of liquids far from the critical point?,recursive,groq_llama70b,0.7575,0.749,0.8626,0.7897
+cet,23,concept,Why does pressure have little effect on the properties of liquids far from the critical point?,semantic,groq_llama70b,0.6337,0.7744,0.8342,0.7474
+canonical,12,concept,Why do two intensive properties fix the state of a homogeneous single-component substance?,sentence,groq_llama70b,0.6709,0.8553,0.7011,0.7424
+canonical,12,concept,Why do two intensive properties fix the state of a homogeneous single-component substance?,recursive,groq_llama70b,0.7184,0.8409,0.7151,0.7581
+canonical,12,concept,Why do two intensive properties fix the state of a homogeneous single-component substance?,semantic,groq_llama70b,0.6709,0.8286,0.7233,0.741
+wiki,21,comparison,"How do the three laws of thermodynamics differ in what they say about energy, entropy, and absolute zero?",sentence,groq_llama70b,0.738,0.9226,0.779,0.8132
+wiki,21,comparison,"How do the three laws of thermodynamics differ in what they say about energy, entropy, and absolute zero?",recursive,groq_llama70b,0.7064,0.8743,0.7886,0.7897
+wiki,21,comparison,"How do the three laws of thermodynamics differ in what they say about energy, entropy, and absolute zero?",semantic,groq_llama70b,0.6919,0.8676,0.7988,0.7861
+canonical,15,comparison,How does sensible heat differ from latent heat?,sentence,groq_llama70b,0.7465,0.835,0.8521,0.8112
+canonical,15,comparison,How does sensible heat differ from latent heat?,recursive,groq_llama70b,0.6626,0.7863,0.8553,0.7681
+canonical,15,comparison,How does sensible heat differ from latent heat?,semantic,groq_llama70b,0.7247,0.8317,0.8318,0.7961
+wiki,17,comparison,How does an adiabatic process differ from an isothermal process?,sentence,groq_llama70b,0.7528,0.6987,0.8615,0.771
+wiki,17,comparison,How does an adiabatic process differ from an isothermal process?,recursive,groq_llama70b,0.6624,0.7504,0.8709,0.7612
+wiki,17,comparison,How does an adiabatic process differ from an isothermal process?,semantic,groq_llama70b,0.7197,0.7522,0.8711,0.781
+wiki,18,comparison,How does a closed system differ from an isolated system in terms of allowed energy transfers?,sentence,groq_llama70b,0.7095,0.8174,0.795,0.774
+wiki,18,comparison,How does a closed system differ from an isolated system in terms of allowed energy transfers?,recursive,groq_llama70b,0.775,0.865,0.8804,0.8401
+wiki,18,comparison,How does a closed system differ from an isolated system in terms of allowed energy transfers?,semantic,groq_llama70b,0.7463,0.8035,0.816,0.7886

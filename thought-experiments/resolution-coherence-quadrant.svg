@@ -1,0 +1,90 @@
+<svg width="680" height="520" viewBox="0 0 680 520" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Resolution vs Chunk Coherence quadrant diagram</title>
+<desc>Four quadrants showing combinations of high/low ResolutionScore and ChunkCoherence, with dot patterns illustrating embedding cluster shapes</desc>
+
+<style>
+  text { font-family: Arial, sans-serif; }
+  .th { font-size: 14px; font-weight: 600; }
+  .ts { font-size: 12px; font-weight: 400; }
+</style>
+
+<!-- Quadrant backgrounds -->
+<rect x="60" y="40" width="270" height="210" rx="4" fill="#E1F5EE" opacity="0.6"/>
+<rect x="350" y="40" width="270" height="210" rx="4" fill="#FAECE7" opacity="0.6"/>
+<rect x="60" y="270" width="270" height="210" rx="4" fill="#EAF3DE" opacity="0.6"/>
+<rect x="350" y="270" width="270" height="210" rx="4" fill="#FCEBEB" opacity="0.6"/>
+
+<!-- Axes -->
+<line x1="60" y1="480" x2="618" y2="480" stroke="#64748B" stroke-width="1.5"/>
+<polygon points="618,476 626,480 618,484" fill="#64748B"/>
+<line x1="60" y1="480" x2="60" y2="32" stroke="#64748B" stroke-width="1.5"/>
+<polygon points="56,32 60,24 64,32" fill="#64748B"/>
+
+<!-- Axis dividers -->
+<line x1="60" y1="260" x2="620" y2="260" stroke="#64748B" stroke-width="0.5" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="340" y1="30" x2="340" y2="480" stroke="#64748B" stroke-width="0.5" stroke-dasharray="4 4" opacity="0.5"/>
+
+<!-- Axis labels -->
+<text class="ts" x="340" y="510" text-anchor="middle" fill="#64748B">ChunkCoherence (within-cluster tightness)</text>
+<text class="ts" x="18" y="260" text-anchor="middle" fill="#64748B" transform="rotate(-90 18 260)">ResolutionScore (between-cluster spread)</text>
+
+<!-- Low / High ticks -->
+<text class="ts" x="200" y="498" text-anchor="middle" fill="#64748B">low</text>
+<text class="ts" x="485" y="498" text-anchor="middle" fill="#64748B">high</text>
+<text class="ts" x="46" y="155" text-anchor="middle" fill="#64748B">high</text>
+<text class="ts" x="46" y="375" text-anchor="middle" fill="#64748B">low</text>
+
+<!-- Q-I: High Resolution, High Coherence (top right) -->
+<text class="th" x="485" y="68" text-anchor="middle" fill="#085041">Good abstraction</text>
+<text class="ts" x="485" y="86" text-anchor="middle" fill="#0F6E56">Chunks spread apart, internally tight</text>
+<circle cx="412" cy="138" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="420" cy="147" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="410" cy="153" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="510" cy="128" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="520" cy="137" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="514" cy="144" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="578" cy="152" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="568" cy="161" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="576" cy="168" r="5" fill="#1D9E75" opacity="0.9"/>
+<text class="ts" x="485" y="218" text-anchor="middle" fill="#085041">SFS → high ✓</text>
+
+<!-- Q-II: High Resolution, Low Coherence (top left) -->
+<text class="th" x="195" y="68" text-anchor="middle" fill="#3C3489">Good separation, bad organisation</text>
+<text class="ts" x="195" y="86" text-anchor="middle" fill="#534AB7">Chunks spread but internally diffuse</text>
+<circle cx="88" cy="118" r="5" fill="#5DCAA5" opacity="0.7"/>
+<circle cx="114" cy="140" r="5" fill="#5DCAA5" opacity="0.7"/>
+<circle cx="98" cy="164" r="5" fill="#5DCAA5" opacity="0.7"/>
+<circle cx="192" cy="112" r="5" fill="#5DCAA5" opacity="0.7"/>
+<circle cx="220" cy="143" r="5" fill="#5DCAA5" opacity="0.7"/>
+<circle cx="204" cy="167" r="5" fill="#5DCAA5" opacity="0.7"/>
+<circle cx="268" cy="118" r="5" fill="#5DCAA5" opacity="0.7"/>
+<circle cx="294" cy="146" r="5" fill="#5DCAA5" opacity="0.7"/>
+<circle cx="282" cy="170" r="5" fill="#5DCAA5" opacity="0.7"/>
+
+<!-- Q-III: Low Resolution, High Coherence (bottom right) -->
+<text class="th" x="485" y="298" text-anchor="middle" fill="#712B13">Tight groups, no topic separation</text>
+<text class="ts" x="485" y="316" text-anchor="middle" fill="#993C1D">Model understands chunks, not distinctions</text>
+<circle cx="454" cy="378" r="5" fill="#7F77DD" opacity="0.9"/>
+<circle cx="463" cy="387" r="5" fill="#7F77DD" opacity="0.9"/>
+<circle cx="457" cy="394" r="5" fill="#7F77DD" opacity="0.9"/>
+<circle cx="477" cy="374" r="5" fill="#AFA9EC" opacity="0.9"/>
+<circle cx="486" cy="384" r="5" fill="#AFA9EC" opacity="0.9"/>
+<circle cx="480" cy="392" r="5" fill="#AFA9EC" opacity="0.9"/>
+<circle cx="500" cy="379" r="5" fill="#CECBF6" opacity="0.9"/>
+<circle cx="509" cy="388" r="5" fill="#CECBF6" opacity="0.9"/>
+<circle cx="503" cy="396" r="5" fill="#CECBF6" opacity="0.9"/>
+
+<!-- Q-IV: Low Resolution, Low Coherence (bottom left) -->
+<text class="th" x="195" y="298" text-anchor="middle" fill="#712B13">Pure chaos</text>
+<text class="ts" x="195" y="316" text-anchor="middle" fill="#993C1D">No separation, no coherence</text>
+<circle cx="88" cy="358" r="5" fill="#D85A30" opacity="0.65"/>
+<circle cx="138" cy="338" r="5" fill="#D85A30" opacity="0.65"/>
+<circle cx="178" cy="388" r="5" fill="#D85A30" opacity="0.65"/>
+<circle cx="108" cy="418" r="5" fill="#D85A30" opacity="0.65"/>
+<circle cx="248" cy="353" r="5" fill="#D85A30" opacity="0.65"/>
+<circle cx="288" cy="408" r="5" fill="#D85A30" opacity="0.65"/>
+<circle cx="218" cy="438" r="5" fill="#D85A30" opacity="0.65"/>
+<circle cx="158" cy="453" r="5" fill="#D85A30" opacity="0.65"/>
+<circle cx="298" cy="368" r="5" fill="#D85A30" opacity="0.65"/>
+
+</svg>

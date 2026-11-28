@@ -1,0 +1,7 @@
+sentence-transformers
+chromadb
+openai
+python-dotenv
+slack-bolt
+numpy
+notebook

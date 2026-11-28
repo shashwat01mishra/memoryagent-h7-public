@@ -1,0 +1,13 @@
+Sensible heat effects refer to heat transfer that causes a change only in the temperature of a system, without any phase transitions, chemical reactions, or compositional changes. Latent heat is the specific amount of heat required to change the phase of a pure substance at constant pressure and temperature. Mean heat capacity is a temperature-averaged value defined over a temperature range to simplify the calculation of enthalpy changes.
+
+The compressibility factor Z measures how much a real gas deviates from ideal-gas behavior. For an ideal gas Z equals one. The acentric factor is a parameter used in advanced corresponding states principles to characterize the non-sphericity of molecular species.
+
+For ideal gases, molecules have negligible volume and do not exert intermolecular forces. Internal energy, enthalpy, and heat capacities depend strictly on temperature alone. Real gas heat capacity equations are assumed exact only when pressure approaches zero.
+
+Enthalpy is assumed independent of pressure changes for ideal gases, and safely assumed independent for real gases at low pressure and high temperatures. For ideal gas mixtures, the mixture properties are treated as a mole-fraction weighted average with no interactive energetic effects among components.
+
+According to the Phase Rule, specifying two intensive properties completely fixes the intensive thermodynamic state of a homogeneous single-component substance. Because the state is fixed, state functions like internal energy can be mapped explicitly to temperature and volume, and enthalpy to temperature and pressure. Calculating sensible heat transfer relies on tracing exact integration paths across these changing parameters.
+
+To determine final temperature given enthalpy change and initial temperature, an iterative procedure is used. First, formulate an initial guess for the final temperature. Second, substitute the temperature guess into the empirical mean heat capacity relation. Third, insert the evaluated mean heat capacity into the restructured thermodynamic equation to compute an updated temperature. Repeat until successive iterations converge within an acceptable tolerance threshold.
+
+The manufacturing sequence of ethylene glycol illustrates different heat types in a real process. Reactants are heated to 250 degrees Celsius as sensible heat. The chemical reaction generates heat which must be removed as exothermic heat of reaction. Absorption in water involves heat of mixing. Purification through distillation involves latent heat of vaporization and condensation.

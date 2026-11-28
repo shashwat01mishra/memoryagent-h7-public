@@ -1,0 +1,30 @@
+## Run 2 — Query Type Experiment (25 queries)
+
+### Results
+
+| Type       | Naive  | Sentence | Recursive | Winner   |
+|------------|--------|----------|-----------|----------|
+| Definition | 0.5188 | 0.5397   | 0.5290    | SENTENCE |
+| Procedure  | 0.7438 | 0.7539   | 0.7590    | RECURSIVE|
+| Concept    | 0.5654 | 0.6039   | 0.5815    | SENTENCE |
+| Comparison | 0.5126 | 0.5325   | 0.5298    | SENTENCE |
+
+| Complexity | Naive  | Sentence | Recursive | Winner   |
+|------------|--------|----------|-----------|----------|
+| Single     | 0.5527 | 0.5730   | 0.5646    | SENTENCE |
+| Multi      | 0.6055 | 0.6303   | 0.6221    | SENTENCE |
+
+### Finding
+Chunking strategy interacts with query type. Sentence wins for 
+definition, concept, comparison — answers are localized to precise 
+sentences. Recursive wins for procedure — answers are sequential 
+arguments spanning multiple sentences. No fixed strategy is optimal.
+
+### Implication
+Adaptive chunking: classify query type first, route to optimal 
+chunking strategy. Measurably better H7 scores than any fixed strategy.
+
+### Limitation
+Definition scores are low overall (0.42–0.44 for Z and acentric factor).
+Simulated response template doesn't fit specialized definitions closely.
+Q↔R floor effect — will resolve with real LLM responses in Stage 3.

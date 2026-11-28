@@ -1,0 +1,21 @@
+# ChromaDB persistent storage — local scratch data, not code.
+# Wildcard catches any folder ending in _db anywhere in the repo
+# (chroma_db, test_chroma_db, persistence_proof_db, real_h7_test_db, etc.)
+*_db/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Personal reading copies — the writeup and its derived exports.
+# Deliberately untracked: drafts for my own reading, not repo records.
+docs/H7_WRITEUP.md
+docs/H7_WRITEUP.pdf
+docs/MemoryAgent-H7_Project_Guide.pdf
+docs/PROJECT_GUIDE.html
+
+# Run logs — transient generation provenance, regenerable.
+arm0_run.log

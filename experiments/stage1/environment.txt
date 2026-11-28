@@ -1,0 +1,57 @@
+# Stage 1 Environment Freeze
+
+This file records the exact software environment used to produce Stage 1 experimental results.
+If any of these versions change, results must be re-run and annotated before comparison.
+
+## Core
+
+| Package               | Version  |
+|-----------------------|----------|
+| Python                | 3.12.4   |
+| numpy                 | 2.3.0    |
+| sentence-transformers | 5.6.0    |
+
+## Embedding Model
+
+| Property        | Value                                        |
+|-----------------|----------------------------------------------|
+| Model name      | `sentence-transformers/all-MiniLM-L6-v2`     |
+| Embedding dim   | 384                                          |
+| Max seq length  | 256 tokens                                   |
+| Similarity      | Cosine                                       |
+
+## Datasets
+
+| Dataset        | File                      | Sentences | Words (approx) |
+|----------------|---------------------------|-----------|----------------|
+| CET notes      | `tests/sample.txt`        | 24        | ~400           |
+| Wikipedia thermo | `tests/wiki_thermo.txt` | 59        | ~1200          |
+
+## Reproducibility Notes
+
+- HuggingFace Hub network calls are disabled during experiments (`HF_HUB_OFFLINE=1`).
+- The model is loaded from the local HuggingFace cache.
+- All cosine similarity computations use `numpy` (no GPU).
+- Results are deterministic given the same model and text inputs (no stochastic sampling).
+- Sentence boundary detection is regex-based (`_SENTENCE_BOUNDARY_RE` in `h7/chunkers.py`).
+  No tokenizer or external NLP library is involved.
+
+## How to Reproduce
+
+```powershell
+# Run all lightweight tests (no embedder)
+python tests/test_span_invariants.py
+python tests/test_sentence_assignment.py
+python tests/test_resolution_geometry.py
+python tests/test_sentence_break_rate.py
+
+# Run full pipeline tests (requires model cache)
+$env:HF_HUB_OFFLINE=1; $env:PYTHONIOENCODING="utf-8"
+python tests/test_chunkers.py
+python tests/test_metrics_reorg.py
+python tests/test_h7.py
+python tests/test_heterogeneity.py
+python tests/test_pipeline.py
+python tests/test_query_types.py
+python tests/test_wiki_h7.py
+```

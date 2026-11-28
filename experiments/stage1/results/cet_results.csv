@@ -1,0 +1,6 @@
+# Baseline chunking metrics for CET notes dataset
+# Evaluates H7 component/composite scores across different chunking methods
+Method,Q_C_similarity,C_R_similarity,Q_R_similarity,H7_composite
+Naive,0.7725,0.8056,0.8690,0.8157
+Recursive,0.7990,0.8029,0.8690,0.8236
+Sentence,0.8318,0.8260,0.8690,0.8422

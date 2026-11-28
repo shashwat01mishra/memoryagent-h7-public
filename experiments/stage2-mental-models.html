@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MemoryAgent-H7 — Stage 2 Mental Models</title>
+<style>
+  :root {
+    --bg: #faf9f5;
+    --card: #ffffff;
+    --border: #e5e3da;
+    --text-primary: #1f1e1c;
+    --text-secondary: #56554f;
+    --text-muted: #8b897f;
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1b19;
+      --card: #262521;
+      --border: #3a3833;
+      --text-primary: #ecebe3;
+      --text-secondary: #b4b2a8;
+      --text-muted: #84827a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 80px;
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: var(--font);
+    line-height: 1.7;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 24px; font-weight: 500; margin: 0 0 4px; }
+  .sub { color: var(--text-muted); font-size: 14px; margin: 0 0 40px; }
+  h2 { font-size: 18px; font-weight: 500; margin: 48px 0 6px; }
+  .caption { color: var(--text-secondary); font-size: 15px; margin: 0 0 20px; }
+  .card {
+    background: var(--card);
+    border: 0.5px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    overflow-x: auto;
+  }
+  .note {
+    border-left: 2px solid var(--border);
+    padding: 4px 0 4px 16px;
+    margin: 20px 0 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  code { font-family: var(--mono); font-size: 13px; }
+  svg { display: block; width: 100%; height: auto; }
+  .t  { font-family: var(--font); font-size: 14px; fill: var(--text-primary); }
+  .ts { font-family: var(--font); font-size: 12px; fill: var(--text-secondary); }
+  .th { font-family: var(--font); font-size: 14px; font-weight: 500; fill: var(--text-primary); }
+  .footer { margin-top: 64px; color: var(--text-muted); font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>MemoryAgent-H7 — Stage 2 mental models</h1>
+  <p class="sub">Reference scaffolding · the memory store as a living field, and the full turn sequence</p>
+
+  <h2>1 · Memory is a cloud of points</h2>
+  <p class="caption">Position = meaning (set by the embedder). Brightness = strength (the metadata). Retrieval is a flashlight that also brightens what it touches.</p>
+  <div class="card">
+    <svg viewBox="0 0 680 440" role="img" aria-label="Memory as a cloud of points in embedding space">
+      <defs>
+        <marker id="arrow1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+      </defs>
+      <rect x="40" y="40" width="600" height="320" rx="14" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+      <text class="ts" x="56" y="62" fill="var(--text-muted)">embedding space — position = meaning</text>
+
+      <line x1="372" y1="150" x2="150" y2="120" stroke="#EF9F27" stroke-width="3" opacity="0.85" stroke-linecap="round"/>
+      <line x1="372" y1="150" x2="250" y2="210" stroke="#EF9F27" stroke-width="2" opacity="0.55" stroke-linecap="round"/>
+      <line x1="372" y1="150" x2="300" y2="95" stroke="#EF9F27" stroke-width="1.2" opacity="0.3" stroke-linecap="round"/>
+
+      <circle cx="150" cy="120" r="13" fill="#1D9E75" opacity="1"/>
+      <circle cx="250" cy="210" r="11" fill="#1D9E75" opacity="0.7"/>
+      <circle cx="300" cy="95" r="9" fill="#1D9E75" opacity="0.45"/>
+      <circle cx="180" cy="250" r="8" fill="#5DCAA5" opacity="0.35"/>
+
+      <circle cx="520" cy="180" r="12" fill="#378ADD" opacity="0.9"/>
+      <circle cx="560" cy="270" r="9" fill="#378ADD" opacity="0.5"/>
+      <circle cx="480" cy="280" r="7" fill="#85B7EB" opacity="0.3"/>
+
+      <circle cx="430" cy="320" r="6" fill="#888780" opacity="0.25"/>
+      <circle cx="120" cy="320" r="5" fill="#888780" opacity="0.2"/>
+
+      <circle cx="372" cy="150" r="9" fill="#D4537E"/>
+      <circle cx="372" cy="150" r="16" fill="none" stroke="#D4537E" stroke-width="1.5" opacity="0.5"/>
+      <text class="th" x="372" y="125" text-anchor="middle" fill="#993556">query</text>
+
+      <text class="ts" x="150" y="103" text-anchor="middle" fill="#0F6E56">entropy</text>
+      <text class="ts" x="520" y="163" text-anchor="middle" fill="#185FA5">boiling pt</text>
+
+      <g transform="translate(56,378)">
+        <circle cx="6" cy="0" r="6" fill="#1D9E75"/>
+        <text class="ts" x="18" y="4" fill="var(--text-secondary)">thermo cluster</text>
+        <circle cx="146" cy="0" r="6" fill="#378ADD"/>
+        <text class="ts" x="158" y="4" fill="var(--text-secondary)">phase cluster</text>
+        <circle cx="280" cy="0" r="6" fill="#888780" opacity="0.3"/>
+        <text class="ts" x="292" y="4" fill="var(--text-secondary)">faded / weak</text>
+        <line x1="420" y1="0" x2="445" y2="0" stroke="#EF9F27" stroke-width="3"/>
+        <text class="ts" x="452" y="4" fill="var(--text-secondary)">flashlight = retrieval</text>
+      </g>
+    </svg>
+  </div>
+  <p class="note">
+    The three ChromaDB columns map onto the picture: <code>embedding</code> → where the dot sits · <code>metadata.strength</code> → how bright · <code>document</code> → the label handed back to the agent. The embedder places the dots; ChromaDB only holds the coordinates and finds nearest neighbours. Retrieval brightens the dots it lands on (strength bump + reinforcement), so the cloud reorganises around what's actually queried. Faded dots cross the prune floor and wink out.
+  </p>
+
+  <h2>2 · One turn, start to finish</h2>
+  <p class="caption">Retrieve always (teal). The LLM + real-H7 middle is Stage 3 (dashed, empty now). Store is the gated path (purple). The <code>h7_score</code> parameter is the seam where today's test value becomes tomorrow's real H7 — the store itself never changes.</p>
+  <div class="card">
+    <svg viewBox="0 0 680 760" role="img" aria-label="One agent turn: retrieve always, store gated, with the Stage 3 seam marked">
+      <defs>
+        <marker id="arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+      </defs>
+
+      <rect x="232" y="24" width="216" height="40" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+      <text class="th" x="340" y="40" text-anchor="middle" dominant-baseline="central" fill="#2C2C2A">user message arrives</text>
+      <text class="ts" x="340" y="54" text-anchor="middle" dominant-baseline="central" fill="#5F5E5A">a query / sentence</text>
+
+      <line x1="340" y1="64" x2="340" y2="88" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow2)"/>
+
+      <rect x="232" y="88" width="216" height="40" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.5"/>
+      <text class="th" x="340" y="104" text-anchor="middle" dominant-baseline="central" fill="#0C447C">embed query → q</text>
+      <text class="ts" x="340" y="118" text-anchor="middle" dominant-baseline="central" fill="#185FA5">a point in the space</text>
+
+      <line x1="340" y1="128" x2="340" y2="152" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow2)"/>
+
+      <rect x="200" y="152" width="280" height="56" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/>
+      <text class="th" x="340" y="172" text-anchor="middle" dominant-baseline="central" fill="#085041">retrieve — always</text>
+      <text class="ts" x="340" y="190" text-anchor="middle" dominant-baseline="central" fill="#0F6E56">flashlight: K nearest dots</text>
+
+      <rect x="500" y="150" width="158" height="60" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.5"/>
+      <text class="ts" x="579" y="167" text-anchor="middle" dominant-baseline="central" fill="#854F0B">touches metadata:</text>
+      <text class="ts" x="579" y="183" text-anchor="middle" dominant-baseline="central" fill="#854F0B">strength↑, reinforce+=gap</text>
+      <text class="ts" x="579" y="199" text-anchor="middle" dominant-baseline="central" fill="#854F0B">reset last_retrieved</text>
+      <line x1="480" y1="180" x2="498" y2="180" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow2)" opacity="0.6"/>
+
+      <line x1="340" y1="208" x2="340" y2="232" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow2)"/>
+
+      <rect x="150" y="232" width="380" height="92" rx="10" fill="none" stroke="#BA7517" stroke-width="1" stroke-dasharray="5 4"/>
+      <text class="ts" x="160" y="248" fill="#854F0B">Stage 3 only — not built yet</text>
+      <rect x="172" y="258" width="160" height="48" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.5"/>
+      <text class="th" x="252" y="276" text-anchor="middle" dominant-baseline="central" fill="#633806">q + chunks → LLM</text>
+      <text class="ts" x="252" y="292" text-anchor="middle" dominant-baseline="central" fill="#854F0B">generates response R</text>
+      <rect x="348" y="258" width="164" height="48" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.5"/>
+      <text class="th" x="430" y="276" text-anchor="middle" dominant-baseline="central" fill="#633806">compute REAL h7</text>
+      <text class="ts" x="430" y="292" text-anchor="middle" dominant-baseline="central" fill="#854F0B">needs Q, C, AND R</text>
+      <line x1="332" y1="282" x2="346" y2="282" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow2)" opacity="0.7"/>
+
+      <line x1="340" y1="324" x2="340" y2="350" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow2)"/>
+      <text class="ts" x="468" y="340" text-anchor="start" fill="var(--text-secondary)">h7_score = the seam</text>
+      <text class="ts" x="468" y="356" text-anchor="start" fill="var(--text-muted)">test value now, real R later</text>
+
+      <rect x="232" y="350" width="216" height="36" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.5"/>
+      <text class="th" x="340" y="368" text-anchor="middle" dominant-baseline="central" fill="#72243E">store(text, emb, h7_score)</text>
+
+      <line x1="340" y1="386" x2="340" y2="410" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow2)"/>
+
+      <rect x="220" y="410" width="240" height="56" rx="8" fill="#EEEDFE" stroke="#7F77DD" stroke-width="0.5"/>
+      <text class="th" x="340" y="430" text-anchor="middle" dominant-baseline="central" fill="#26215C">1 · dedup check</text>
+      <text class="ts" x="340" y="448" text-anchor="middle" dominant-baseline="central" fill="#534AB7">cos &gt; 0.85? keep stronger, stop</text>
+
+      <line x1="340" y1="466" x2="340" y2="490" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow2)"/>
+
+      <rect x="220" y="490" width="240" height="56" rx="8" fill="#EEEDFE" stroke="#7F77DD" stroke-width="0.5"/>
+      <text class="th" x="340" y="510" text-anchor="middle" dominant-baseline="central" fill="#26215C">2 · gate check</text>
+      <text class="ts" x="340" y="528" text-anchor="middle" dominant-baseline="central" fill="#534AB7">h7 below threshold? reject, stop</text>
+
+      <line x1="340" y1="546" x2="340" y2="570" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow2)"/>
+
+      <rect x="220" y="570" width="240" height="56" rx="8" fill="#EEEDFE" stroke="#7F77DD" stroke-width="0.5"/>
+      <text class="th" x="340" y="590" text-anchor="middle" dominant-baseline="central" fill="#26215C">3 · write new dot</text>
+      <text class="ts" x="340" y="608" text-anchor="middle" dominant-baseline="central" fill="#534AB7">strength = h7, reinforce = 0</text>
+
+      <line x1="340" y1="626" x2="340" y2="650" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow2)"/>
+
+      <rect x="220" y="650" width="240" height="56" rx="8" fill="#EEEDFE" stroke="#7F77DD" stroke-width="0.5"/>
+      <text class="th" x="340" y="670" text-anchor="middle" dominant-baseline="central" fill="#26215C">4 · prune sweep</text>
+      <text class="ts" x="340" y="688" text-anchor="middle" dominant-baseline="central" fill="#534AB7">below floor? delete</text>
+
+      <g transform="translate(150,722)">
+        <rect x="0" y="0" width="13" height="13" rx="3" fill="#9FE1CB" stroke="#1D9E75" stroke-width="0.5"/>
+        <text class="ts" x="19" y="10" fill="var(--text-secondary)">always runs</text>
+        <rect x="120" y="0" width="13" height="13" rx="3" fill="#CECBF6" stroke="#7F77DD" stroke-width="0.5"/>
+        <text class="ts" x="139" y="10" fill="var(--text-secondary)">store: gated path</text>
+        <rect x="280" y="0" width="13" height="13" rx="3" fill="none" stroke="#BA7517" stroke-width="1" stroke-dasharray="3 2"/>
+        <text class="ts" x="299" y="10" fill="var(--text-secondary)">Stage 3 plug-in</text>
+      </g>
+    </svg>
+  </div>
+  <p class="note">
+    The one-line carry: <strong>retrieve always</strong> (teal, the only read that touches metadata); the <strong>LLM + real-H7 middle is Stage 3</strong> (dashed, empty now); <strong>store is the gated purple path</strong>, and the <code>h7_score</code> parameter is the seam where today's chosen test value becomes tomorrow's real H7 — with <code>store()</code> never changing a line. The purple band <em>is</em> <code>memory_store.py</code>'s <code>store()</code>. The teal band is <code>retrieve()</code>. The dashed band is the reason <code>store()</code> takes <code>h7_score</code> as an argument instead of computing it.
+  </p>
+
+  <p class="footer">MemoryAgent-H7 · Stage 2 reference · regenerate or edit freely</p>
+
+</div>
+</body>
+</html>

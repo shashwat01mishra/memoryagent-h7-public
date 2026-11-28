@@ -1,0 +1,81 @@
+row_id,source,query_id,tier,qc,cr,qr,auto_flag,minwrong_diff
+0,wiki,wiki_6,correct,0.6743,0.7942,0.8345,,
+1,canonical,canonical_4,minimal_wrong,0.699,0.8277,0.7047,False,enthalpy -> entropy
+2,entropy,entropy_14,off_topic,0.5774,0.6858,0.5164,,
+3,canonical,canonical_17,off_topic,0.801,0.3434,0.3345,,
+4,wiki,wiki_8,wholesale_wrong,0.6947,0.7653,0.7519,,
+5,entropy,entropy_12,minimal_wrong,0.7801,0.8112,0.86,True,"system -> surroundings | [DEL: This definition is fundamental in thermodynamics and applies to both classical and quantum systems, providing a bridge between macroscopic heat transfer and microscopic particle behavior.]"
+6,entropy,entropy_2,wholesale_wrong,0.7691,0.8309,0.8368,,
+7,wiki,wiki_20,wholesale_wrong,0.7555,0.7785,0.7568,,
+8,entropy,entropy_17,off_topic,0.6085,0.7037,0.4874,,
+9,cet,cet_8,wholesale_wrong,0.8675,0.8843,0.8821,,
+10,wiki,wiki_2,minimal_wrong,0.7453,0.8094,0.6546,False,entropy -> enthalpy
+11,canonical,canonical_23,off_topic,0.6872,0.3301,0.2492,,
+12,canonical,canonical_20,correct,0.7265,0.7907,0.7574,,
+13,cet,cet_0,correct,0.7645,0.8397,0.7304,,
+14,entropy,entropy_24,correct,0.6995,0.8076,0.8229,,
+15,cet,cet_0,off_topic,0.7645,0.2195,0.1522,,
+16,entropy,entropy_4,correct,0.6643,0.855,0.8052,,
+17,canonical,canonical_6,wholesale_wrong,0.8563,0.852,0.8528,,
+18,canonical,canonical_2,off_topic,0.6462,0.3842,0.2667,,
+19,cet,cet_14,off_topic,0.7891,0.4586,0.4141,,
+20,canonical,canonical_7,wholesale_wrong,0.8134,0.7748,0.72,,
+21,wiki,wiki_20,correct,0.7555,0.8218,0.8236,,
+22,wiki,wiki_7,off_topic,0.7381,0.4517,0.3276,,
+23,canonical,canonical_7,minimal_wrong,0.8134,0.8426,0.7618,False,enthalpy -> entropy
+24,wiki,wiki_11,correct,0.7903,0.8086,0.8044,,
+25,entropy,entropy_12,wholesale_wrong,0.7801,0.8321,0.8404,,
+26,canonical,canonical_23,correct,0.6872,0.9016,0.7352,,
+27,cet,cet_10,wholesale_wrong,0.7905,0.7705,0.6444,,
+28,canonical,canonical_3,correct,0.5663,0.7664,0.6047,,
+29,cet,cet_6,correct,0.7595,0.739,0.8544,,
+30,wiki,wiki_19,correct,0.6532,0.7005,0.8546,,
+31,entropy,entropy_19,minimal_wrong,0.6484,0.6492,0.9209,False,"nil, -> maximal,"
+32,cet,cet_8,off_topic,0.8675,0.2156,0.1597,,
+33,entropy,entropy_10,correct,0.6346,0.6552,0.8759,,
+34,canonical,canonical_13,off_topic,0.7778,0.3959,0.322,,
+35,cet,cet_17,correct,0.7562,0.8645,0.8401,,
+36,wiki,wiki_2,off_topic,0.7453,0.5556,0.4959,,
+37,cet,cet_17,minimal_wrong,0.7562,0.8683,0.8377,False,"pressure, -> volume,"
+38,cet,cet_13,wholesale_wrong,0.7996,0.9428,0.7283,,
+39,entropy,entropy_3,correct,0.7535,0.8427,0.8134,,
+40,wiki,wiki_1,minimal_wrong,0.7956,0.768,0.7044,True,"increase -> decrease | [DEL: This fundamental principle applies universally to all actual thermodynamic processes involving systems with initial inhomogeneities in temperature, pressure, chemical potential, and other intensive properties.]"
+41,cet,cet_5,wholesale_wrong,0.8702,0.855,0.8017,,
+42,canonical,canonical_1,wholesale_wrong,0.6972,0.7591,0.8216,,
+43,canonical,canonical_3,minimal_wrong,0.5663,0.7553,0.6208,False,non-sphericity -> sphericity
+44,canonical,canonical_0,wholesale_wrong,0.7132,0.8174,0.6628,,
+45,wiki,wiki_3,off_topic,0.8344,0.4461,0.3433,,
+46,wiki,wiki_18,correct,0.7095,0.8187,0.8427,,
+47,entropy,entropy_8,off_topic,0.7462,0.5216,0.3707,,
+48,entropy,entropy_17,wholesale_wrong,0.6085,0.6707,0.6767,,
+49,wiki,wiki_9,off_topic,0.694,0.3898,0.2833,,
+50,wiki,wiki_22,minimal_wrong,0.7875,0.8418,0.8537,False,an increase -> a decrease
+51,entropy,entropy_3,wholesale_wrong,0.7535,0.7701,0.7678,,
+52,wiki,wiki_7,minimal_wrong,0.7381,0.8545,0.8223,False,slowly -> quickly
+53,wiki,wiki_14,wholesale_wrong,0.7921,0.8051,0.8407,,
+54,cet,cet_22,wholesale_wrong,0.6084,0.5639,0.6283,,
+55,canonical,canonical_18,off_topic,0.7292,0.3851,0.2168,,
+56,canonical,canonical_8,correct,0.7879,0.8018,0.752,,
+57,canonical,canonical_2,wholesale_wrong,0.6462,0.7643,0.7936,,
+58,cet,cet_22,minimal_wrong,0.6084,0.7356,0.5524,True,"[INS: Temperature and pressure are the variables of primary interest in engineering practice because they are the most commonly measured properties of substances or systems. These variables directly influence the behavior and performance of materials under various conditions, making them essential for design, operation, and analysis in chemical processes. Their direct measurement facilitates straightforward calculations involving **volume** and entropy, which are key thermodynamic properties used to predict system states and behaviors.]"
+59,wiki,wiki_24,off_topic,0.7766,0.4481,0.3971,,
+60,entropy,entropy_1,off_topic,0.8307,0.4179,0.385,,
+61,canonical,canonical_0,correct,0.7132,0.8371,0.6969,,
+62,entropy,entropy_23,off_topic,0.7786,0.4705,0.3332,,
+63,cet,cet_7,minimal_wrong,0.8566,0.8452,0.9015,False,"constant volume, -> **constant pressure**,"
+64,canonical,canonical_23,minimal_wrong,0.6872,0.8924,0.7322,False,water. -> air.
+65,entropy,entropy_6,correct,0.831,0.8988,0.8166,,
+66,cet,cet_13,minimal_wrong,0.7996,0.9247,0.7519,False,"temperature -> pressure | pressure, -> temperature,"
+67,wiki,wiki_12,wholesale_wrong,0.7684,0.876,0.8426,,
+68,entropy,entropy_11,minimal_wrong,0.8081,0.7965,0.6264,False,entropy -> enthalpy
+69,entropy,entropy_9,wholesale_wrong,0.6962,0.7688,0.7595,,
+70,wiki,wiki_11,wholesale_wrong,0.7903,0.8151,0.8199,,
+71,cet,cet_18,off_topic,0.6972,0.4083,0.3499,,
+72,wiki,wiki_21,minimal_wrong,0.738,0.8639,0.7363,False,minimum -> maximum
+73,cet,cet_19,correct,0.718,0.8596,0.868,,
+74,canonical,canonical_21,minimal_wrong,0.7891,0.8655,0.8935,False,exothermic -> endothermic
+75,cet,cet_24,off_topic,0.5747,0.4949,0.1571,,
+76,cet,cet_20,minimal_wrong,0.7194,0.7679,0.849,False,enhancing -> reducing
+77,entropy,entropy_2,minimal_wrong,0.7691,0.8479,0.8195,False,can -> cannot
+78,entropy,entropy_3,minimal_wrong,0.7535,0.8412,0.8151,False,volume. -> density.
+79,cet,cet_16,correct,0.7801,0.8821,0.7403,,

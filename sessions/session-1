@@ -1,0 +1,6 @@
+Stage 1 complete. 
+H7 produces scores of 0.8157 / 0.8236 / 0.8422 
+across naive, recursive, sentence chunking on CET thermodynamics text. 
+Sentence beat recursive unexpectedly — overlap diluted the chunk vector for this query type. 
+Q↔R fixed at 0.869 because response is simulated — will vary in Stage 3 with real LLM output. 
+Next: Stage 2, agent/memory_store.py — ChromaDB wrapper with Ebbinghaus strength metadata.

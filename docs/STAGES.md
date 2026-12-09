@@ -112,7 +112,7 @@ Full argument in the writeup (untracked, local only). Retracted mechanism in
 
 **Done when:** after N interactions, the agent has abstract schemas that weren't explicitly told to it — they emerged from episode consolidation.
 
-NOT STARTED — **zero lines of code.** Fully specified in `SYSTEM_DESIGN.md` §Layer 4
+NOT STARTED — **zero lines of code.** Fully specified in `docs/SYSTEM_DESIGN.md` §Layer 4
 and never begun. It is still buildable today: Layers 1–2 already supply the stored
 episodes it would cluster, and it needs no unresolved metric.
 

@@ -130,9 +130,9 @@ What is built:
 What is not built:
 - `agent/agent_loop.py` (perceive → retrieve → generate → store) is a stub.
 - The Slack interface (`slack_interface/bot.py`) is a stub.
-- The consolidation pass is designed in `SYSTEM_DESIGN.md` but has no code.
+- The consolidation pass is designed in `docs/SYSTEM_DESIGN.md` but has no code.
 
-`STAGES.md` tracks the status of each stage.
+`docs/STAGES.md` tracks the status of each stage.
 
 ## How to run
 

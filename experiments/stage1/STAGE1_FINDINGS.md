@@ -386,7 +386,7 @@ where `DocumentStructure` captures sentence-semantic boundary alignment — a re
 
 ### Compression mechanism (canned → real generation score drop) — plausible, not verified
 
-Composite scores dropped from the canned-response era (~0.82-0.84) to real generation (~0.77-0.80). One recovered data point (`sessions/session-1`, N=1 query, predates `semantic_chunk` existing) shows qr frozen identically at 0.869 across all three chunkers — solid evidence the response leg carried zero retrieval signal under the canned design. It does *not* cleanly show qc was untouched: qc moved by a comparable amount (+0.06 to +0.09) in that single comparison, which contradicts a clean "concentrated in cr/qr, not qc" story. Given the N=1 sample and uncertain code-version match, this should be described as a plausible, unverified mechanism, not a confirmed one.
+Composite scores dropped from the canned-response era (~0.82-0.84) to real generation (~0.77-0.80). One recovered data point (`docs/sessions/session-1`, N=1 query, predates `semantic_chunk` existing) shows qr frozen identically at 0.869 across all three chunkers — solid evidence the response leg carried zero retrieval signal under the canned design. It does *not* cleanly show qc was untouched: qc moved by a comparable amount (+0.06 to +0.09) in that single comparison, which contradicts a clean "concentrated in cr/qr, not qc" story. Given the N=1 sample and uncertain code-version match, this should be described as a plausible, unverified mechanism, not a confirmed one.
 
 ### Open threads (Stage 1 redo)
 
